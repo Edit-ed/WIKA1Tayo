@@ -1,82 +1,31 @@
-﻿define n = Character("Nighten", image="nighten")
+﻿# Asset placement, relative to game/ (variables are defined in scripts/characters.rpy)
+# images/bg/classroom.png - Scene 1
+# images/bg/css_bldg.png - Scene 2
+# images/bg/cafeteria.png - Scene 3
+# images/bg/cac.png - Scene 4
+# images/bg/css_lobby.png - Scene 5
+# images/bg/hallway_papunta_sa_library_common_area.png - Scene 6
+# images/bg/library_common_area.png - Scene 6
+# images/sprites/name/{name} {emotion}.png
+# audio/bgm/classroom.ogg - Scene 1
+# audio/bgm/css_bldg.ogg - Scene 2
+# audio/bgm/cafeteria.ogg - Scene 3
+# audio/bgm/cac.ogg - Scene 4
+# audio/bgm/css_lobby.ogg - Scene 5
+# audio/bgm/library.ogg - Scene 6
+# audio/sfx/overlapping_voices.ogg - Scene 1, 3
+# audio/sfx/campus_ambience.ogg - Scene 4, 6
+# audio/sfx/mahinang_ingay_ng_mga_estudyante.ogg - Scene 6
+# audio/sfx/chair_sounds.ogg - Scene 1
+# audio/sfx/notification_sa_laptop.ogg - Scene 1
+# audio/sfx/typing_on_phone_keyboard.ogg - Scene 2
+# audio/sfx/message_notification.ogg - Scene 2
+# audio/sfx/fast_typing_on_mechanical_keyboard.ogg - Scene 2
+# audio/sfx/boot_up_ng_laptop.ogg - Scene 2
+# audio/sfx/footsteps.ogg - Scene 3, 4, 6
+# audio/sfx/footsteps_approaching.ogg - Scene 5
 
-define n_nvl = Character("Nighten", kind=nvl, image="nighten", callback=Phone_SendSound)
-define e_nvl = Character("Eileen", kind=nvl, callback=Phone_ReceiveSound)
-
-define config.adv_nvl_transition = None
-define config.nvl_adv_transition = Dissolve(0.3)
-
-#To show the dialouge with the phone in screen
-screen fixed_dialogue(who, what):
-    zorder 100
-    style_prefix "say"
-
-    window:
-        id "window"
-
-        if who:
-            window:
-                id "namebox"
-                style "namebox"
-                text who style "say_label"
-
-        text what style "say_dialogue"
-
-init python:
-    def say_fixed(who, what):
-        renpy.show_screen("fixed_dialogue", who, what)
-        renpy.pause()          # waits for a click
-        renpy.hide_screen("fixed_dialogue")
-
-label option_1:
-    e_nvl "really."
-    show nighten phone e1m2
-    $ say_fixed("Nighten", "oh.")
-    return
-
-label option_2:
-    nvl_narrator "You cannot message this person no longer."
-    show nighten phone e1m2
-    $ say_fixed("Nighten", "oh.")
-    return
-
-
-
-# skips the main menu
-label main_menu:
-    return
-
+# Game start
 label start:
-    scene bg village with dissolve
-    pause 1.0
 
-    show nighten normal e1m1 at center:
-        yoffset 1080
-        ease 0.7 yoffset 0
-
-    n "Hello this is a test"
-    n e1m1 "this shows my image"
-    n e1m2 "and another one"
-    n e2m1 "now my eyes are closed"
-    n e2m2 "it's closed but now my mouth is also closed"
-
-    show nighten phone e1m2_b:
-        ease 0.5 xalign 0.7
-    n "i believe im now holding a phone"
-
-    nvl_narrator "Nighten added Eileen to the group chat"
-    n_nvl e2m2_b "heya welcome to testing"
-    e_nvl "who the hell"
-    n_nvl e2m1_b "haha silly you."
-    $ say_fixed("Nighten", "i think im looking at my phone now")
-    n_nvl e1m2_b "we talked about showing off the phone the other day. didja forget you dummy"
-    e_nvl "what."
-    e_nvl "I dont even know you."
-    
-    menu(nvl=True):
-        "really?":
-            n_nvl "really?"
-            jump option_1
-        "its-a-me, nighten!": 
-            n_nvl "its-a-me, nighten!"
-            jump option_2
+    jump scene_1_classroom
