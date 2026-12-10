@@ -1305,37 +1305,34 @@ style notify_text:
 
 
 screen nvl(dialogue, items=None):
-    if nvl_mode == "phone":
-        use PhoneDialogue(dialogue, items)
-    else:
-        window:
-            style "nvl_window"
+    window:
+        style "nvl_window"
 
-            has vbox:
-                spacing gui.nvl_spacing
+        has vbox:
+            spacing gui.nvl_spacing
 
-            ## Displays dialogue in either a vpgrid or the vbox.
-            if gui.nvl_height:
+        ## Displays dialogue in either a vpgrid or the vbox.
+        if gui.nvl_height:
 
-                vpgrid:
-                    cols 1
-                    yinitial 1.0
-
-                    use nvl_dialogue(dialogue)
-
-            else:
+            vpgrid:
+                cols 1
+                yinitial 1.0
 
                 use nvl_dialogue(dialogue)
 
-            ## Displays the menu, if given. The menu may be displayed incorrectly if
-            ## config.narrator_menu is set to True.
-            for i in items:
+        else:
 
-                textbutton i.caption:
-                    action i.action
-                    style "nvl_button"
+            use nvl_dialogue(dialogue)
 
-        add SideImage() xalign 0.0 yalign 1.0
+        ## Displays the menu, if given. The menu may be displayed incorrectly if
+        ## config.narrator_menu is set to True.
+        for i in items:
+
+            textbutton i.caption:
+                action i.action
+                style "nvl_button"
+
+    add SideImage() xalign 0.0 yalign 1.0
 
 
 screen nvl_dialogue(dialogue):
