@@ -4,7 +4,7 @@ label menu_scene_2_riri:
     menu:
         "Magandang araw, Riri. Medyo nahirapan lamang akong unawain ang mensahe mo kanina. Mas mainam sana kung sinusunod mo ang karaniwang baybay ng mga salita upang madaling basahin.":
             m "Magandang araw, Riri. Medyo nahirapan lamang akong unawain ang mensahe mo kanina. Mas mainam sana kung sinusunod mo ang karaniwang baybay ng mga salita upang madaling basahin."
-            r sad "heehe sorry PHh0WzzzsX! 94n1to 74l4Ga @kq0uhhhh m49TYP3, m@zz m481lIS phhow kaazzzi 5@ aaakiN at par@ng signatur3 na r1n n@m1ng mga j3J3! s1mül@n K0 na p0 170ng l4p7op mooohhh!"
+            r neutral "heehe sorry PHh0WzzzsX! 94n1to 74l4Ga @kq0uhhhh m49TYP3, m@zz m481lIS phhow kaazzzi 5@ aaakiN at par@ng signatur3 na r1n n@m1ng mga j3J3! s1mül@n K0 na p0 170ng l4p7op mooohhh!"
 
         "Magandang araw, Riri. Maraming salamat sa pagpunta. Kakaiba man sa nakasanayan ko ang paraan mo ng pagsulat, ikinagagalak kong makilala ka. Narito ang aking laptop.":
             m "Magandang araw, Riri. Maraming salamat sa pagpunta. Kakaiba man sa nakasanayan ko ang paraan mo ng pagsulat, ikinagagalak kong makilala ka. Narito ang aking laptop."

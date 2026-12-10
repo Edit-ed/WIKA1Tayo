@@ -3,7 +3,6 @@ define m = Character('Me')
 define j = Character('John', image='john') #John Leñon, conyo
 define g = Character('Gigi', image='gigi') #"Gino 'Gigi' Dalisay", bekimon
 define r = Character('Riri', image='riri') #Rhea Mae 'Riri' Macaraeg, jejemon
-define a = Character('Amara', image='amara') #Amara Calimag, formal
 define d = Character('Dan', image='dan') #Dan Wagayen, jargon
 define b = Character('balbal_name', dynamic=True, image='balbal') #Princess 'PB' Bautista, balbal/baliktad
 

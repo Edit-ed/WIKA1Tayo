@@ -12,11 +12,11 @@ label scene_1_classroom:
     m "Unang araw na ng klase sa kolehiyo. Inaasahan kong magiging maayos at sistematiko ang mga magiging talakayan ngayon." (what_italic=True)
 
     play sound sfx_chair_sounds
-    show dan neutral with dissolve
+    show dan happy with dissolve
 
     "Isang lalaking naka-salamin at may bitbit na makapal na libro ang umupo sa bakanteng upuang sa tabi mo."
 
-    d neutral "Dan Wagayen. 4th Year BS Physics. If you’re looking for a random seatmate, statistically, this row has a high probability of remaining unoccupied until our professor arrives."
+    d happy "Dan Wagayen. 4th Year BS Physics. If you’re looking for a random seatmate, statistically, this row has a high probability of remaining unoccupied until our professor arrives."
 
     m "Paumanhin po. Maari ko po bang matanong sainyo kung ano ang nakasaad sa silabus hinggil sa takdang-aralin para sa susunod na linggo?"
 
@@ -26,7 +26,7 @@ label scene_1_classroom:
 
     call menu_scene_1_jargon
 
-    d neutral "Sa BS Physics, ito ang standard operational lexicon namin. Bawat sosyolek at disiplina ay may sariling paraan ng pagkakategorya ng reyalidad. Teka… napapansin kong sub-optimal ang sync ng laptop at schedule mo."
+    d happy "Sa BS Physics, ito ang standard operational lexicon namin. Bawat sosyolek at disiplina ay may sariling paraan ng pagkakategorya ng reyalidad. Teka… napapansin kong sub-optimal ang sync ng laptop at schedule mo."
 
     play sound sfx_notification_sa_laptop
 

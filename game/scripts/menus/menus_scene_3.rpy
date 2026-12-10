@@ -4,11 +4,11 @@ label menu_scene_3_jeepney_routes:
     menu:
         "Hindi ka pa ba pamilyar sa mga pampublikong transportasyon dito? Madali lamang namang unawain ang mga ruta.":
             m "Hindi ka pa ba pamilyar sa mga pampublikong transportasyon dito? Madali lamang namang unawain ang mga ruta."
-            j sad "Oh, fair enough. I’m from Manila kasi and mostly took Grab before transferring dito, so commuting via jeepney is literally a whole new world for me eh."
+            j neutral "Oh, fair enough. I’m from Manila kasi and mostly took Grab before transferring dito, so commuting via jeepney is literally a whole new world for me eh."
 
         "Ikinagagalak kong tumulong. Maaari nating tingnan ang mga palatandaan sa ruta upang hindi ka na maligaw.":
             m "Ikinagagalak kong tumulong. Maaari nating tingnan ang mga palatandaan sa ruta upang hindi ka na maligaw."
-            j happy "Sobrang lifesaver ka! Thank you so much! Super intimidating kasi magtanong minsan when you’re not used to commuting via jeep."
+            j angry "Sobrang lifesaver ka! Thank you so much! Super intimidating kasi magtanong minsan when you’re not used to commuting via jeep."
 
         "Medyo bago rin ako rito, ngunit tutulungan kitang unawain ang mga ruta base lamang sa aking pagkakaalam.":
             m "Medyo bago rin ako rito, ngunit tutulungan kitang unawain ang mga ruta base lamang sa aking pagkakaalam."
