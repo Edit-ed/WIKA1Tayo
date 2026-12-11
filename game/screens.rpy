@@ -129,13 +129,16 @@ style namebox is default
 style namebox_label is say_label
 
 
+transform textbox_fade:
+    alpha 0.9
+
 style window:
     xalign 0.5
     xfill True
     yalign gui.textbox_yalign
     ysize gui.textbox_height
 
-    background Image("gui/textbox.png", xalign=0.5, yalign=1.0)
+    background At(Image("gui/textbox.png", xalign=0.3, yalign=0.45), textbox_fade)
 
 style namebox:
     xpos gui.name_xpos
@@ -158,6 +161,8 @@ style say_dialogue:
     xpos gui.dialogue_xpos
     xsize gui.dialogue_width
     ypos gui.dialogue_ypos
+
+    color "#000000"
 
     adjust_spacing False
 
@@ -292,7 +297,8 @@ screen navigation():
     vbox:
         style_prefix "navigation"
 
-        xpos gui.navigation_xpos
+        # xpos gui.navigation_xpos
+        xalign 0.95
         yalign 0.5
 
         spacing gui.navigation_spacing
@@ -310,6 +316,8 @@ screen navigation():
         textbutton _("Load") action ShowMenu("load")
 
         textbutton _("Preferences") action ShowMenu("preferences")
+
+        textbutton _("Characters") action ShowMenu("characters")
 
         if _in_replay:
 
@@ -342,6 +350,7 @@ style navigation_button:
 
 style navigation_button_text:
     properties gui.text_properties("navigation_button")
+    xalign 1.0
 
 
 ## Main Menu screen ############################################################
@@ -387,7 +396,7 @@ style main_menu_frame:
     xsize 420
     yfill True
 
-    background "gui/overlay/main_menu.png"
+    # background "gui/overlay/main_menu.png"
 
 style main_menu_vbox:
     xalign 1.0
@@ -420,7 +429,7 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
     style_prefix "game_menu"
 
     if main_menu:
-        add gui.main_menu_background
+        add gui.game_menu_background
     else:
         add gui.game_menu_background
 
@@ -428,7 +437,7 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
         style "game_menu_outer_frame"
 
         hbox:
-
+            xoffset -400
             ## Reserve space for the navigation section.
             frame:
                 style "game_menu_navigation_frame"
@@ -503,7 +512,7 @@ style game_menu_outer_frame:
     bottom_padding 45
     top_padding 180
 
-    background "gui/overlay/game_menu.png"
+    # background "gui/overlay/game_menu.png"
 
 style game_menu_navigation_frame:
     xsize 420
@@ -1557,7 +1566,7 @@ style main_menu_frame:
 
 style game_menu_outer_frame:
     variant "small"
-    background "gui/phone/overlay/game_menu.png"
+    # background "gui/phone/overlay/game_menu.png"
 
 style game_menu_navigation_frame:
     variant "small"

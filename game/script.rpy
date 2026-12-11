@@ -25,6 +25,19 @@
 # audio/sfx/footsteps.ogg - Scene 3, 4, 6
 # audio/sfx/footsteps_approaching.ogg - Scene 5
 
+# screen pause_hub():
+#     tag menu
+
+#     vbox:
+#         textbutton "Characters" action ShowMenu("characters")
+#         textbutton "Preferences" action ShowMenu("preferences")
+#         textbutton "Save" action ShowMenu("save")
+#         textbutton "Load" action ShowMenu("load")
+#         textbutton "Resume" action Return()
+
+# define config.game_menu_action = ShowMenu("pause_hub")
+# default _game_menu_screen = "pause_hub"
+
 # Game start
 label start:
 
